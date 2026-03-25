@@ -1,0 +1,9 @@
+opencv-python
+opencv-contrib-python
+numpy
+SpeechRecognition
+pyttsx3
+PyAudio
+pytesseract
+pyserial
+gtts
